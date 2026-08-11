@@ -17,11 +17,6 @@ export class WSRoom<T extends WSData = WSData> {
     private clients: Map<string, WSClient<T>>;
 
     /**
-     * Bun server instance (set when attached to Bun.serve).
-     */
-    private server: Server<T> | null;
-
-    /**
      * Room handler implementation
      */
     private handler: WSRoomHandler<T>;
